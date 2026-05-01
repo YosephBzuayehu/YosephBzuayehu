@@ -19,7 +19,7 @@
 ## 🛠️ Tech Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,python,java,git,sass,mysql,figma,html,css,github,php,laravel,nodejs,csharp,bootstrap,android,kotlin,cplusplus,django,ai,mongodb" />
+  <img src="https://skillicons.dev/icons?i=js,react,python,java,git,github,sass,mysql,postgresql,cpp,figma,html,css,php,laravel,nodejs,csharp,bootstrap,android,kotlin,cplusplus,django,mongodb,firebase" />
 </p>
 ---
 
